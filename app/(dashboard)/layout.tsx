@@ -1,30 +1,63 @@
-import { Bookmark, BookText, ChartNetwork, Clock, FileDown, FilePen, House, Mail, PanelLeft, Radio, School, Settings, Sparkles, Users } from "lucide-react";
+import {
+	Bell,
+	Bookmark,
+	BookText,
+	ChartNetwork,
+	Clock,
+	FileDown,
+	FilePen,
+	House,
+	Mail,
+	MessageCircle,
+	PanelLeft,
+	Radio,
+	School,
+	Search,
+	Settings,
+	Sparkles,
+	Users,
+} from "lucide-react";
 import Image from "next/image";
 
 function DashLayout({ children }: { children: React.ReactNode }) {
 	return (
 		<div className="drawer lg:drawer-open">
 			<input id="my-drawer-4" type="checkbox" className="drawer-toggle" />
-			<div className="drawer-content bg-white m-4 lg:ml-0 rounded-2xl h-[calc(100dvh-var(--spacing)*4*2)] overflow-y-auto">
+			<div className="drawer-content bg-white m-4 lg:ml-0 rounded-2xl h-[calc(100dvh-var(--spacing)*4*2)] overflow-y-auto p-4">
 				{/* Navbar */}
-				<nav className="navbar w-full ">
-					<label htmlFor="my-drawer-4" aria-label="open sidebar" className="btn btn-square btn-ghost">
+				<nav className="navbar w-full px-4 border border-base-200 rounded-xl items-center">
+					<label htmlFor="my-drawer-4" aria-label="open sidebar" className="btn btn-square btn-ghost btn-sm lg:hidden mr-2">
 						{/* Sidebar toggle icon */}
-						<svg
-							xmlns="http://www.w3.org/2000/svg"
-							viewBox="0 0 24 24"
-							strokeLinejoin="round"
-							strokeLinecap="round"
-							strokeWidth="2"
-							fill="none"
-							stroke="currentColor"
-							className="my-1.5 inline-block size-4">
-							<path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z"></path>
-							<path d="M9 4v16"></path>
-							<path d="M14 10l2 2l-2 2"></path>
-						</svg>
+						<PanelLeft className="size-5" />
 					</label>
-					<div className="px-4">Navbar Title</div>
+					<div className="flex justify-end sm:justify-between items-center flex-1">
+						<div className="breadcrumbs text-sm py-0 max-sm:hidden">
+							<ul>
+								<li>
+									<a className="text-base-300">Maham</a>
+								</li>
+								<li>
+									<button>
+										<FilePen className="size-4" />
+										<span className="font-bold">Exams</span>
+									</button>
+								</li>
+							</ul>
+						</div>
+
+						<div className="flex gap-4">
+							<button className="btn btn-square max-sm:btn-sm btn-outline border-base-200">
+								<Bell className="size-4" />
+							</button>
+							<button className="btn btn-square max-sm:btn-sm btn-outline border-base-200 indicator">
+								<span className="indicator-item indicator-bottom status bg-secondary"></span>
+								<MessageCircle className="size-4" />
+							</button>
+							<button className="btn btn-square max-sm:btn-sm btn-outline border-base-200">
+								<Search className="size-4" />
+							</button>
+						</div>
+					</div>
 				</nav>
 				{/* Page content here */}
 				<div className="p-4 ">{children}</div>
@@ -32,7 +65,7 @@ function DashLayout({ children }: { children: React.ReactNode }) {
 
 			<div className="drawer-side is-drawer-close:overflow-visible">
 				<label htmlFor="my-drawer-4" aria-label="close sidebar" className="drawer-overlay"></label>
-				<div className="flex min-h-full flex-col items-start is-drawer-close:w-14 is-drawer-open:w-64 max-lg:bg-base-300">
+				<div className="flex min-h-full flex-col items-start is-drawer-close:w-14 is-drawer-open:w-64 max-lg:bg-base-100">
 					<div className="sticky top-4 z-99 backdrop-blur-2xl px-4 mt-4 flex justify-between w-full is-drawer-close:justify-center mb-4">
 						{/* logo */}
 						<div className="size-10 bg-primary-content mask mask-hexagon flex items-center justify-center gap-1 is-drawer-close:hidden">
