@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+	name: "school-ui";
+	default: true;
+	prefersdark: false;
+	color-scheme: "light";
+
+	/* Base surfaces */
+	--color-base-100: #f4f2f4; /* app background */
+	--color-base-200: #e3e1e8; /* sidebar */
+	--color-base-300: #cdcbcd; /* borders/dividers */
+	--color-base-content: #1b1a1b; /* main text */
+
+	/* Brand / accents */
+	--color-primary: #c6cdf5; /* blue cards */
+	--color-primary-content: #1b1a1b;
+
+	--color-secondary: #fae5ce; /* yellow cards */
+	--color-secondary-content: #1b1a1b;
+
+	--color-accent: #e3e1e8;
+	--color-accent-content: #1b1a1b;
+
+	/* Semantic colors */
+	--color-success: #cff5e3;
+	--color-success-content: #1b1a1b;
+
+	--color-info: #e3ecfa;
+	--color-info-content: #1b1a1b;
+
+	--color-warning: #fae5ce;
+	--color-warning-content: #1b1a1b;
+
+	--color-error: #f5cfcf;
+	--color-error-content: #1b1a1b;
+
+	/* Neutral */
+	--color-neutral: #e3e1e8;
+	--color-neutral-content: #1b1a1b;
+
+	/* UI feel */
+	--radius-selector: 0.5rem;
+	--radius-field: 0.75rem;
+	--radius-box: 1.5rem;
+
+	--size-selector: 0.25rem;
+	--size-field: 0.25rem;
+	--border: 1px;
+	--depth: 1;
+	--noise: 0;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.bg-gradient {
+	background: #f4f2f4;
+	background: linear-gradient(317deg, rgba(244, 242, 244, 1) 0%, rgba(244, 242, 244, 1) 55%, rgba(205, 203, 205, 1) 100%);
 }
