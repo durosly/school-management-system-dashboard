@@ -56,12 +56,34 @@ This project is an **educational frontend implementation**, not a commercial clo
 
 ## 📁 Project Structure
 
-├── app/ # Next.js App Router pages
-├── components/ # Reusable dashboard components
-├── public/ # Static assets
-├── styles/ # Global styles
-├── tailwind.config.ts # Tailwind configuration
-└── README.md
+```
+school-management-system-dashboard/
+├── app/                          # Next.js App Router
+│   ├── globals.css              # Global styles
+│   ├── layout.tsx               # Root layout
+│   └── (dashboard)/             # Dashboard route group
+│       ├── layout.tsx           # Dashboard layout
+│       ├── page.tsx             # Dashboard page
+│       └── __components/        # Dashboard-specific components
+│           └── calender.tsx     # Calendar component
+├── types/                        # TypeScript type definitions
+│   └── calendar-dates.d.ts      # Calendar dates type definitions
+├── public/                       # Static assets
+│   ├── file.svg
+│   ├── globe.svg
+│   ├── next.svg
+│   ├── vercel.svg
+│   └── window.svg
+├── eslint.config.mjs            # ESLint configuration
+├── next.config.ts               # Next.js configuration
+├── postcss.config.mjs           # PostCSS configuration
+├── tsconfig.json                # TypeScript configuration
+├── tailwind.config.ts           # Tailwind CSS configuration
+├── package.json                 # Dependencies and scripts
+├── package-lock.json            # Dependency lock file
+├── CONTRIBUTING.md              # Contribution guidelines
+└── README.md                     # Project documentation
+```
 
 ---
 
