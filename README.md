@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 School Management System Dashboard
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white)
+![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?logo=daisyui&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open%20Source-Contributions%20Welcome-brightgreen)
 
-First, run the development server:
+A **modern School Management Dashboard UI** built with **Next.js, TypeScript, Tailwind CSS, and DaisyUI**.
+
+This project is designed for:
+
+- 🧠 Learning modern frontend architecture
+- ⚡ Hackathons & rapid prototyping
+- 🌱 Beginner-friendly open-source contributions
+- 🎨 UI experimentation with real-world layouts
+
+---
+
+## 🚀 Why This Project Exists
+
+Most beginners struggle to find **clean, real-world dashboard projects** to contribute to.
+
+This repository aims to:
+
+- Provide a **production-style dashboard UI**
+- Encourage **first-time open-source contributors**
+- Serve as a **hackathon-ready starter**
+- Showcase best practices with **Next.js App Router + TypeScript**
+
+---
+
+## 🎨 Design Inspiration & Credit
+
+The UI layout is inspired by the following dashboard concept:
+
+> **School Management Dashboard**  
+> Designed by **Amir Baghian**
+>
+> 🔗 Original Tweet:  
+> https://twitter.com/amirbaqian/status/2000550748694986783
+
+All credit goes to the original designer.  
+This project is an **educational frontend implementation**, not a commercial clone.
+
+---
+
+## 🧰 Tech Stack
+
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **UI Components:** DaisyUI
+
+---
+
+## 📁 Project Structure
+
+├── app/ # Next.js App Router pages
+├── components/ # Reusable dashboard components
+├── public/ # Static assets
+├── styles/ # Global styles
+├── tailwind.config.ts # Tailwind configuration
+└── README.md
+
+---
+
+## ⚡ Getting Started
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/durosly/school-management-system-dashboard.git
+cd school-management-system-dashboard
+
+```
+
+### 2️⃣ Install dependencies
+
+```bash
+npm install
+
+```
+
+### 3️⃣ Run the dev server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Visit 👉 http://localhost:3000
