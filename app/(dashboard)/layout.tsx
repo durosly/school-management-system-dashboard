@@ -25,7 +25,7 @@ function DashLayout({ children }: { children: React.ReactNode }) {
 			<input id="my-drawer-4" type="checkbox" className="drawer-toggle" />
 			<div className="drawer-content bg-white m-4 lg:ml-0 rounded-2xl h-[calc(100dvh-var(--spacing)*4*2)] overflow-y-auto p-4">
 				{/* Navbar */}
-				<nav className="navbar w-full px-4 border border-base-200 rounded-xl items-center">
+				<nav className="navbar w-full px-4 border border-base-100 rounded-xl items-center sticky top-0 z-999 backdrop-blur-md">
 					<label htmlFor="my-drawer-4" aria-label="open sidebar" className="btn btn-square btn-ghost btn-sm lg:hidden mr-2">
 						{/* Sidebar toggle icon */}
 						<PanelLeft className="size-5" />
@@ -60,7 +60,7 @@ function DashLayout({ children }: { children: React.ReactNode }) {
 					</div>
 				</nav>
 				{/* Page content here */}
-				<div className="p-4 ">{children}</div>
+				<>{children}</>
 			</div>
 
 			<div className="drawer-side is-drawer-close:overflow-visible">

@@ -57,3 +57,13 @@
 	background: #f4f2f4;
 	background: linear-gradient(317deg, rgba(244, 242, 244, 1) 0%, rgba(244, 242, 244, 1) 55%, rgba(205, 203, 205, 1) 100%);
 }
+
+@layer utilities {
+	.scrollbar-hide {
+		-ms-overflow-style: none; /* IE & Edge */
+		scrollbar-width: none; /* Firefox */
+	}
+	.scrollbar-hide::-webkit-scrollbar {
+		display: none; /* Chrome, Safari, Opera */
+	}
+}
